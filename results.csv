@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains only alcohol, which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,Software purchase of 480.00 EUR is over 200.00 EUR; reviewer should confirm the purchase was authorised.
+3,accommodation,110.00,APPROVED,Accommodation at 110.00 EUR per night is within the 120.00 EUR limit.
+4,meal,60.00,APPROVED,Client meal with Omega Ltd of 60.00 EUR is within the 80.00 EUR limit.
+5,services,150.00,APPROVED,Services purchase of 150.00 EUR is within the 200.00 EUR limit.
+6,meal,25.00,APPROVED,Meal of 25.00 EUR is within the 30.00 EUR limit.
+7,software,80.00,APPROVED,Software purchase of 80.00 EUR is within the 200.00 EUR limit.
+8,meal,18.00,MANUAL_REVIEW,The same document was also submitted in claim(s) 23; reviewer should check that it is not reimbursed twice.
+9,meal,95.00,REJECTED,Client meal of 95.00 EUR exceeds the 80.00 EUR limit.
+10,equipment,90.00,APPROVED,Equipment purchase of 90.00 EUR is within the 200.00 EUR limit.
+11,services,60.00,MANUAL_REVIEW,The claim does not state a clear business purpose; reviewer should ask the employee what the expense was for.
+12,equipment,200.00,APPROVED,Equipment purchase of 200.00 EUR is within the 200.00 EUR limit.
+13,transport,10.00,MANUAL_REVIEW,The claimed amount (30.00 EUR) does not match the document (10.00 EUR); reviewer should check which amount is correct.
+14,software,49.00,APPROVED,Software purchase of 49.00 EUR is within the 200.00 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,The document is a credit note with a negative amount (-20.00 EUR); reviewer should check which original expense it refers to.
+16,accommodation,115.00,APPROVED,Accommodation at 115.00 EUR per night is within the 120.00 EUR limit.
+17,accommodation,140.00,REJECTED,"Accommodation costs 140.00 EUR per night (1 night), above the 120.00 EUR limit."
+18,equipment,450.00,MANUAL_REVIEW,Equipment purchase of 450.00 EUR is over 200.00 EUR; reviewer should confirm the purchase was authorised.
+19,meal,24.80,APPROVED,Client meal with Muller GmbH of 24.80 EUR is within the 80.00 EUR limit.
+20,transport,14.00,APPROVED,Taxi ride with a clear business purpose.
+21,services,40.00,MANUAL_REVIEW,The same document was also submitted in claim(s) 25; reviewer should check that it is not reimbursed twice.
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night (2 nights), above the 120.00 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,The same document was also submitted in claim(s) 8; reviewer should check that it is not reimbursed twice.
+24,transport,9.00,APPROVED,Public transport is always approved.
+25,services,40.00,MANUAL_REVIEW,The same document was also submitted in claim(s) 21; reviewer should check that it is not reimbursed twice.
+26,services,150.00,APPROVED,Services purchase of 150.00 EUR is within the 200.00 EUR limit.
+27,services,100.00,APPROVED,Services purchase of 100.00 EUR is within the 200.00 EUR limit.
+28,meal,40.00,REJECTED,Meal of 40.00 EUR exceeds the 30.00 EUR limit and is not a client meal.
+29,other,45.00,MANUAL_REVIEW,The claim does not state a clear business purpose; reviewer should ask the employee what the expense was for. Expense (Mix Store) does not fit a policy category; reviewer should decide whether it is reimbursable.
+30,equipment,530.00,MANUAL_REVIEW,Equipment purchase of 530.00 EUR is over 200.00 EUR; reviewer should confirm the purchase was authorised.
+31,services,35.00,APPROVED,Services purchase of 35.00 EUR is within the 200.00 EUR limit.
+32,transport,12.00,APPROVED,Public transport is always approved.
+33,transport,12.00,APPROVED,Taxi ride with a clear business purpose.
+34,equipment,150.00,APPROVED,Equipment purchase of 150.00 EUR is within the 200.00 EUR limit.
+35,software,-12.00,MANUAL_REVIEW,The document is a credit note with a negative amount (-12.00 EUR); reviewer should check which original expense it refers to.
+36,services,120.00,APPROVED,Services purchase of 120.00 EUR is within the 200.00 EUR limit.
+37,transport,59.90,APPROVED,Public transport is always approved.
+38,software,12.00,APPROVED,Software purchase of 12.00 EUR is within the 200.00 EUR limit.
+39,transport,30.00,APPROVED,Public transport is always approved.
+40,meal,6.00,APPROVED,Meal of 6.00 EUR is within the 30.00 EUR limit.
