@@ -1,0 +1,21 @@
+id,employee,submitted_date,amount_eur,description,document
+G01,Ana,2026-12-22,28.00,Lunch during the workday,g01.pdf
+G02,Ivan,2026-12-22,50.00,Lunch with a client,g02.pdf
+G03,Sara,2026-12-22,10.25,Taxi to a client meeting,g03.pdf
+G04,Luka,2026-12-22,200.00,Hotel for a conference,g04.pdf
+G05,Marko,2026-12-22,220.00,"Hotel, two nights at a trade fair",g05.pdf
+G06,Petar,2026-12-22,18.00,Taxi to the cinema on Saturday,g06.pdf
+G07,Jelena,2026-12-22,170.00,"Monitor for work, lunch while buying",g07.pdf
+G08,Nikola,2026-12-22,30.00,Lunch during the workday,g08.pdf
+G09,Milica,2026-12-22,30.50,Lunch during the workday,g09.pdf
+G10,Vuk,2026-12-22,80.00,"Lunch with client, Gamma d.o.o.",g10.pdf
+G11,Djordje,2026-12-22,200.00,Licence for a code review tool,g11.pdf
+G12,Tamara,2026-12-22,250.00,Security audit for the client project,g12.pdf
+G13,Teodora,2026-12-22,85.00,Winter jacket,g13.pdf
+G14,Jovan,2026-12-22,15.00,Team drinks after work,g14.pdf
+G15,Ana,2026-12-22,45.00,Bus to the office of a client,g15.pdf
+G16,Luka,2026-12-22,-35.00,Refund for cancelled note-taking plan,g16.pdf
+G17,Sara,2026-12-22,12.00,"Breakfast, business trip",g17.pdf
+G18,Sara,2026-12-22,12.00,Breakfast on a business trip,g18.pdf
+G19,Marko,2026-12-22,24.90,"Train Munich - Stuttgart, client visit",g19.pdf
+G20,Nikola,2026-12-22,390.00,Hotel for a three-day workshop,g20.pdf

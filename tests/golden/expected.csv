@@ -1,0 +1,21 @@
+id,category,amount_eur,decision,case
+G01,meal,28.00,MANUAL_REVIEW,mixed alcohol
+G02,meal,50.00,MANUAL_REVIEW,client name missing
+G03,transport,10.25,MANUAL_REVIEW,no EUR amount
+G04,accommodation,200.00,MANUAL_REVIEW,nights unknown
+G05,accommodation,220.00,APPROVED,110/night
+G06,transport,18.00,REJECTED,personal taxi
+G07,equipment,170.00,APPROVED,largest category
+G08,meal,30.00,APPROVED,meal limit boundary
+G09,meal,30.50,REJECTED,just over meal limit
+G10,meal,80.00,APPROVED,client meal boundary
+G11,software,200.00,APPROVED,200 inclusive
+G12,services,250.00,MANUAL_REVIEW,over 200
+G13,other,85.00,REJECTED,personal expense
+G14,meal,15.00,REJECTED,alcohol only
+G15,transport,4.50,MANUAL_REVIEW,amount mismatch
+G16,software,-35.00,MANUAL_REVIEW,credit note
+G17,meal,12.00,MANUAL_REVIEW,duplicate
+G18,meal,12.00,MANUAL_REVIEW,duplicate
+G19,transport,24.90,APPROVED,public transport
+G20,accommodation,390.00,REJECTED,130/night

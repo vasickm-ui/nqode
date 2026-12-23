@@ -1,0 +1,21 @@
+id,category,amount_eur,decision,reasoning
+G01,meal,28.00,MANUAL_REVIEW,"The document includes alcohol (6.00 EUR), which is not reimbursed; reviewer should approve only the amount without alcohol."
+G02,meal,50.00,MANUAL_REVIEW,"Client meal within the limit, but the client's name is not stated; reviewer should ask for the client's name."
+G03,transport,10.25,MANUAL_REVIEW,The document total is 1200.00 RSD with no EUR amount stated; reviewer should check the EUR value.
+G04,accommodation,200.00,MANUAL_REVIEW,Accommodation of 200.00 EUR without a stated number of nights; reviewer should check the price per night against the 120 EUR limit.
+G05,accommodation,220.00,APPROVED,Accommodation at 110.00 EUR per night is within the 120.00 EUR limit.
+G06,transport,18.00,REJECTED,"Taxi is reimbursed only for business, and no business purpose is given."
+G07,equipment,170.00,APPROVED,Equipment purchase of 170.00 EUR is within the 200.00 EUR limit.
+G08,meal,30.00,APPROVED,Meal of 30.00 EUR is within the 30.00 EUR limit.
+G09,meal,30.50,REJECTED,Meal of 30.50 EUR exceeds the 30.00 EUR limit and is not a client meal.
+G10,meal,80.00,APPROVED,Client meal with Gamma d.o.o. of 80.00 EUR is within the 80.00 EUR limit.
+G11,software,200.00,APPROVED,Software purchase of 200.00 EUR is within the 200.00 EUR limit.
+G12,services,250.00,MANUAL_REVIEW,Services purchase of 250.00 EUR is over 200.00 EUR; reviewer should confirm the purchase was authorised.
+G13,equipment,85.00,MANUAL_REVIEW,The claim does not state a clear business purpose; reviewer should ask the employee what the expense was for.
+G14,meal,15.00,REJECTED,"The document contains only alcohol, which is not reimbursed."
+G15,transport,4.50,MANUAL_REVIEW,The claimed amount (45.00 EUR) does not match the document (4.50 EUR); reviewer should check which amount is correct.
+G16,software,-35.00,MANUAL_REVIEW,The document is a credit note with a negative amount (-35.00 EUR); reviewer should check which original expense it refers to.
+G17,meal,12.00,MANUAL_REVIEW,The same document was also submitted in claim(s) G18; reviewer should check that it is not reimbursed twice.
+G18,meal,12.00,MANUAL_REVIEW,The same document was also submitted in claim(s) G17; reviewer should check that it is not reimbursed twice.
+G19,transport,24.90,APPROVED,Public transport is always approved.
+G20,accommodation,390.00,REJECTED,"Accommodation costs 130.00 EUR per night (3 nights), above the 120.00 EUR limit."
