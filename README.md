@@ -13,7 +13,7 @@ pip install -r requirements.txt
 ```
 
 1. Get a free API key at <https://aistudio.google.com/api-keys>.
-2. Copy `.env.example` to `.env` and set `GEMINI_API_KEY=...` (`.env` is git-ignored).
+2. Copy `.env.example` to `.env` and set `GEMINI_API_KEY=...`.
 3. Run:
 
 ```bash
